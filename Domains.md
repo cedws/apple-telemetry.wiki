@@ -1,4 +1,3 @@
-# Domains
 The purpose of this page is to hopefully shed some light on the purpose of some of these Apple domains. You can use this to choose which services you want to allow or block.
 
 ### iCloud
